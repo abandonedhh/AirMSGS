@@ -439,11 +439,4 @@ A license file is not currently included in this repository. Unless a license is
 
 ---
 
-## Contact
 
-For questions about the paper or code, please open a GitHub issue or contact:
-
-**Jie Wang**  
-School of Safety Science and Engineering  
-Anhui University of Science and Technology  
-Email: `2024095@aust.edu.cn`
