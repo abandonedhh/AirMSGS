@@ -16,7 +16,6 @@ This repository provides the PyTorch implementation and visualization code for *
 AirMSGS is designed to model air-quality sequences with complex short-term fluctuations, long-term trends, dynamic spatial correlations, and heterogeneous temporal patterns. It combines multi-scale temporal construction, gated temporal and spatial attention, gated spatiotemporal fusion, and dynamic scale fusion in a unified forecasting framework.
 
 > **Paper:** *AirMSGS: A Multi-Scale Gated Spatiotemporal Framework for Air Quality Prediction*  
-> **Current status:** Manuscript under review.
 
 ---
 
