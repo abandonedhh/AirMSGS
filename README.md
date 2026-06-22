@@ -8,7 +8,7 @@
   <img alt="Python" src="https://img.shields.io/badge/Python-3.9-blue">
   <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-1.11.0-ee4c2c">
   <img alt="Task" src="https://img.shields.io/badge/Task-Air%20Quality%20Prediction-green">
-  <img alt="Status" src="https://img.shields.io/badge/Paper-Under%20Review-orange">
+  
 </p>
 
 This repository provides the PyTorch implementation and visualization code for **AirMSGS**, a multi-scale gated spatiotemporal framework for multi-site air quality prediction.
